@@ -1,0 +1,28 @@
+Execution test on made-up files (MADE UP, FOR EXECUTION ONLY), 2026-12-21
+02_label.py runs with the stub: passed
+02 writes one label per kept occupation, model and run, large category 1 left out: passed
+02 reads every label from the answers: passed
+02 refuses the paid backend without --allow-paid-calls: passed
+03_scores.py runs (direct): passed
+03_scores.py runs (chained): passed
+points: all E1 gives 1, all E0 gives 0, E2 and E3 give 0.5: passed
+combined is the mean of the three models: passed
+large category 1 is excluded from the scores: passed
+direct medium means equal an independent computation: passed
+chained medium means equal an independent computation: passed
+the two readings differ when categories are uneven (the switch matters): passed
+consistency: the 4 to 4 occupation is not consistent and the 5 to 3 one is, for every model: passed
+consistency share per model equals the mean of the per-occupation flags: passed
+expert medium score is the mean over experts: passed
+planted E1 shares come back inside their 95 percent intervals (stub labels): passed
+03 large-category scores (direct) equal an independent mean of fine scores: passed
+planted E1 shares come back from 03's fine scores inside their 95 percent intervals: passed
+04_tables.py runs and writes Table 1 and Table 2: passed
+stars: p 0.0147 gives one star, p 0.0001 three: passed
+03 reads one labels file per model and gives the scores of the single file: passed
+03 reports no dropped occupation when none is dropped: passed
+02 refuses to write over an existing labels file: passed
+03 stops on the same labels given twice: passed
+03 leaves the combined score blank when one model has no label: passed
+03 reports occupations missing from either file: passed
+no script holds a path of one computer: passed

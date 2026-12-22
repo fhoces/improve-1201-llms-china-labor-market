@@ -1,0 +1,49 @@
+Printed Table 2 (PDF pp. 41-44, read from the LaTeX source of arXiv v2): 63 rows, columns expert, GLM, GPT-4, InternLM, combined
+
+1. OCD 2022 counts (01_ocd.py, consultation draft; out/ocd_counts.txt has the final edition too)
+   large categories: paper 8, ours 8: equal
+   medium categories: paper 79, ours 79: equal
+   small categories: paper 449, ours 449: equal
+   fine categories: paper 1636, ours 1636: equal
+   fine categories outside large 1, 7, 8: paper 1606, ours 1606: equal
+   medium categories in Table 2 / with fine occupations in large 2 to 6: paper 63, ours 63: equal
+   the 63 codes of Table 2 against the OCD medium codes with fine occupations in large 2 to 6: same set
+   final edition's classification table, for comparison: large 8, medium 79, small 450, fine 1639 (parsed; differs from the paper)
+
+2. Table 1 medium panel from the printed Table 2 (inputs taken as printed; 04_tables.py functions)
+   GLM mean: paper 0.40, ours 0.3997: equal at 2 digits
+   GLM std: paper 0.15, ours 0.1502: equal at 2 digits
+   InternLM mean: paper 0.14, ours 0.1432: equal at 2 digits
+   InternLM std: paper 0.10, ours 0.0981: equal at 2 digits
+   GPT-4 mean: paper 0.22, ours 0.2164: equal at 2 digits
+   GPT-4 std: paper 0.18, ours 0.1752: equal at 2 digits
+   count: paper 63, ours 63
+   corr GLM with InternLM: paper 0.5938***, ours 0.5938***: equal (digits and stars)
+   corr GLM with GPT-4: paper 0.306*, ours 0.3060*: equal (digits and stars)
+   corr InternLM with GPT-4: paper 0.4807***, ours 0.4807***: equal (digits and stars)
+   Figure 1 correlation expert with combined: paper 0.65, ours 0.6531: equal at 2 digits
+   Table 1 fine panel (mean over 1606 fine occupations) from the printed medium scores weighted by fine counts:
+   GLM fine mean: paper 0.44, ours 0.4355: equal at 2 digits
+   InternLM fine mean: paper 0.18, ours 0.1777: equal at 2 digits
+   GPT-4 fine mean: paper 0.24, ours 0.2382: equal at 2 digits
+   combined column against the mean of the three model columns: largest gap 0.00007 (rounding of printed values: under 0.0001 means equal)
+
+3. Large categories: mean of the printed medium scores (chained reading) against the bars read by pixel
+   Figure 10 (LLMs): 9 ticks, largest tick misfit 0.00011; bars left to right; gaps are ours minus bar
+      Professionals and Technicians (large 2): bar 0.4250; mean of medium 0.4167 (gap -0.0083); weighted by fine occupations 0.4250 (gap +0.0000); weighted by small categories 0.4277 (gap +0.0027)
+      Clerks and Related Workers (large 3): bar 0.3487; mean of medium 0.3634 (gap +0.0147); weighted by fine occupations 0.3490 (gap +0.0003); weighted by small categories 0.3534 (gap +0.0047)
+      Social Production Services and Living Services Workers (large 4): bar 0.3024; mean of medium 0.3140 (gap +0.0116); weighted by fine occupations 0.3024 (gap +0.0000); weighted by small categories 0.2979 (gap -0.0045)
+      Manufacturing and Related Workers (large 6): bar 0.1775; mean of medium 0.1789 (gap +0.0014); weighted by fine occupations 0.1777 (gap +0.0002); weighted by small categories 0.1782 (gap +0.0007)
+      Agricultural, Forestry, Husbandry, Fishery Production and Support Workers (large 5): bar 0.1556; mean of medium 0.1492 (gap -0.0064); weighted by fine occupations 0.1557 (gap +0.0001); weighted by small categories 0.1518 (gap -0.0038)
+   Figure 11 (experts): 9 ticks, largest tick misfit 0.00000; bars left to right; gaps are ours minus bar
+      Professionals and Technicians (large 2): bar 0.4077; mean of medium 0.4076 (gap -0.0001); weighted by fine occupations 0.3919 (gap -0.0158); weighted by small categories 0.4019 (gap -0.0058)
+      Clerks and Related Workers (large 3): bar 0.4033; mean of medium 0.4032 (gap -0.0001); weighted by fine occupations 0.4468 (gap +0.0435); weighted by small categories 0.4155 (gap +0.0122)
+      Social Production Services and Living Services Workers (large 4): bar 0.3566; mean of medium 0.3565 (gap -0.0001); weighted by fine occupations 0.3594 (gap +0.0028); weighted by small categories 0.3527 (gap -0.0039)
+      Manufacturing and Related Workers (large 6): bar 0.2864; mean of medium 0.2864 (gap +0.0000); weighted by fine occupations 0.2818 (gap -0.0046); weighted by small categories 0.2837 (gap -0.0027)
+      Agricultural, Forestry, Husbandry, Fishery Production and Support Workers (large 5): bar 0.2268; mean of medium 0.2266 (gap -0.0002); weighted by fine occupations 0.2399 (gap +0.0131); weighted by small categories 0.2328 (gap +0.0060)
+
+4. Printed medium scores that are a whole number of sixteenths over n (n = fine occupations of the category)
+   draft edition's n: GLM 21, InternLM 48, GPT-4 63, of 63 (by chance about 2.6)
+   final edition's n: GLM 22, InternLM 42, GPT-4 55, of 63 (by chance about 2.6)
+   n differs between the editions in 9 categories: 2-02, 2-05, 2-06, 2-07, 2-10, 4-04, 4-07, 4-14, 6-02
+   GPT-4 scores that miss with the final edition's n: 2-05, 2-06, 2-07, 2-10, 4-04, 4-07, 4-14, 6-02

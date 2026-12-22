@@ -1,0 +1,6 @@
+PASTE HERE a Chinese translation of the rubric of Appendix B.1 of the paper (arXiv 2308.08776 v2, PDF p. 35): the opening sentence, the four labels E0 to E3 with their
+definitions, then the lines "职业名称：{title}" and "职业描述：{description}" (the two slots are filled with the title and the description of each occupation), and a last line
+that asks for one label only, E0, E1, E2 or E3. Lines that start with # are skipped. The paper says its own prompt was in Chinese and does not print it, so the translation is
+ours and the opening sentence and the answer format are ours. It derives from the authors' rubric and is not copied in this repository. The code reads this file by default
+(switch --prompt) when it makes paid model calls, and stops with a message while this note is still in it. The file used by the census project has 932 bytes; its sha256 is
+9206162c7009a78fbed179fbcaad9113c5bf9f5fa42ebdd05dd064eb5ef33dc9

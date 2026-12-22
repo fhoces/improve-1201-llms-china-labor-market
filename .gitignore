@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/ocd_descriptions.tsv
+improved/out/ocd_hierarchy_draft.tsv
+improved/out/table2_printed.tsv
+improved/out/labels*.tsv
+improved/test/madeup/

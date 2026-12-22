@@ -1,0 +1,13 @@
+final: large 8, medium 79, small 450, fine 1639
+final: fine outside large categories 1, 7, 8: 1609
+final: medium categories of large 2 to 6 with at least one fine occupation: 63
+final: medium categories of large 2 to 6 with none: 2-99, 3-99, 4-99, 5-99, 6-99
+final: fine by large category: [('1', 25), ('2', 492), ('3', 36), ('4', 356), ('5', 54), ('6', 671), ('7', 4), ('8', 1)]
+draft: large 8, medium 79, small 449, fine 1636
+draft: fine outside large categories 1, 7, 8: 1606
+draft: medium categories of large 2 to 6 with at least one fine occupation: 63
+draft: medium categories of large 2 to 6 with none: 2-99, 3-99, 4-99, 5-99, 6-99
+draft: fine by large category: [('1', 25), ('2', 489), ('3', 36), ('4', 357), ('5', 54), ('6', 670), ('7', 4), ('8', 1)]
+fine in final, not in draft: 2-02-27-07, 2-05-07-16, 2-06-12-09, 2-07-10-00, 2-07-11-01, 2-07-11-02, 2-07-11-03, 2-10-05-00, 3-02-02-01, 4-01-04-00, 4-07-03-08, 6-02-05-08
+fine in draft, not in final: 2-07-10-01, 2-07-10-02, 2-07-10-03, 2-10-05-01, 2-10-05-02, 3-02-02-00, 4-01-04-01, 4-04-04-07, 4-14-03-07
+descriptions: 1636 fine codes, title found at start of 1633, shorter than 10 characters: 1

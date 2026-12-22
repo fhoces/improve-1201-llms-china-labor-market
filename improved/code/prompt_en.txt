@@ -1,0 +1,5 @@
+PASTE HERE the rubric of Appendix B.1 of the paper (arXiv 2308.08776 v2, PDF p. 35), in English, as printed: the opening sentence, the four labels E0 to E3 with
+their definitions, and the occupation block with {title} and {description} where the title and the description of an occupation go. Lines that start with # are skipped. The
+paper prints "a 50 reduction" for E1; the census project read it as 50 percent. The text is the authors' and is not copied in this repository. It is a reference only: the
+code does not read this file. The file used by the census project has 176 words; its sha256 is
+27c90b16b89f9eb5f6163ab41f9a37b4f1859f00143eda698cc61d1a49fd8045
